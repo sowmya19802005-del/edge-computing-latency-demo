@@ -1,12 +1,21 @@
-# Edge vs Cloud Latency Demo
+# Edge vs Cloud Latency Measurement using Flask
 
-This project demonstrates latency differences between an edge server and a cloud server using Flask.
+This project measures the latency difference between Edge Computing and Cloud Computing.
 
-## Run Edge Server
+## How to Run
+
+# Start Edge Server
+
 python edge_server.py
 
-## Run Cloud Server
+# Start Cloud Server
+
 python cloud_server.py
 
-## Test Latency
-python client_test.py
+# Run Latency Test (100 runs + Graphs)
+
+python latency_test.py
+
+# Start Dashboard
+
+python dashboard.py
